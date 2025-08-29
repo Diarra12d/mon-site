@@ -1,0 +1,118 @@
+/* Style global */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #d5dbe0;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Texte défilant (remplace <marquee>) */
+.defilant {
+  background: #ff3399;
+  color: white;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: defilement 8s linear infinite;
+}
+
+@keyframes defilement {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Navigation */
+nav {
+  background: #ff0095;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00;
+  text-decoration: underline;
+}
+
+/* Sections produits */
+section {
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+section h1 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+section img {
+  max-width: 300px;
+  border-radius: 12px;
+  margin-top: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Formulaire de contact */
+.form-container {
+  background: white;
+  padding: 20px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #007BFF;
+}
+
+form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+/* Effet focus */
+form input:focus, form textarea:focus {
+  border: 1px solid #007BFF;
+}
+
+form button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: #007BFF;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:  0.3s;
+}
+form button:hover {
+  background: #0056b3;
+}
